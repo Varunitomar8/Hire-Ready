@@ -4,7 +4,11 @@
 
 ## Project Overview
 
-HireReady is a planned AI-assisted interview preparation platform for college students and fresh graduates. It aims to identify skill gaps, conduct personalised mock interviews, evaluate answers and turn feedback into an actionable study plan.
+HireReady is an AI-assisted interview preparation platform designed to help college students and fresh graduates prepare for internships and job opportunities. It aims to identify skill gaps, conduct personalised mock interviews, evaluate answers and turn feedback into an actionable study plan.
+
+## Target Users
+
+College students and fresh graduates preparing for internships or jobs who need affordable interview practice, personalised feedback and guidance on improving their technical and communication skills.
 
 ## Planned Features
 
@@ -14,7 +18,7 @@ HireReady is a planned AI-assisted interview preparation platform for college st
 4. **Skill Quizzes:** Test candidates on topics where they need improvement.
 5. **Personalised Task Planner:** Convert skill gaps and interview feedback into prioritised tasks with deadlines and progress tracking.
 
-## AI Integration
+## Planned AI Integration
 
 The project plans to use the **Google Gemini API** to analyse resumes and job descriptions, generate interview questions and quizzes, evaluate typed answers, and recommend improvement tasks.
 
@@ -38,9 +42,11 @@ The project plans to use the **Google Gemini API** to analyse resumes and job de
 
 - Project idea and initial scope defined.
 - GitHub repository created.
-- `.gitignore` and initial README added.
-- Application features and AI integration are planned; implementation is not yet complete.
+- `.gitignore` and README added.
+- Development tools (Git, Node.js and npm) installed and verified.
+- Local repository cloned and connected to GitHub.
+- Application development and AI integration are yet to begin.
 
 ## Future Setup
 
-Setup instructions will be added when the application code and development environment are configured.
+Development environment configuration, application structure, database integration and deployment will be completed in upcoming weeks.
