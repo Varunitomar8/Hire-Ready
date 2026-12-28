@@ -11,12 +11,10 @@ HireReady is an AI-assisted interview preparation platform designed to help coll
 College students and fresh graduates preparing for internships or jobs who need affordable interview practice, personalised feedback and guidance on improving their technical and communication skills.
 
 ## Planned Features
-
-1. **Role-Based Accounts:** Candidates practise, mentors review sessions and administrators manage users.
-2. **Skill Gap Analysis:** Compare a candidate's resume with a job description to identify missing skills.
-3. **AI Mock Interviews:** Generate tailored interview questions and evaluate typed answers with structured feedback.
-4. **Skill Quizzes:** Test candidates on topics where they need improvement.
-5. **Personalised Task Planner:** Convert skill gaps and interview feedback into prioritised tasks with deadlines and progress tracking.
+1. **Candidate Accounts:** User registration, login and profile management.
+2. **Skill Gap Analysis:** Compare resumes with job descriptions to identify missing skills.
+3. **AI Mock Interviews:** Generate role-specific questions and evaluate typed answers.
+4. **Interview Feedback and Task List:** Provide structured feedback and simple improvement tasks with completion tracking.
 
 ## Planned AI Integration
 
